@@ -1,7 +1,7 @@
 import {test,spec} from '@playwright/test'
 import { create } from 'node:domain';
 
-
+// this is a test case for amazon login and search functionality
 test("amazonLogin", async({page})=>{
 
     page.goto("https://www.amazon.in/");
