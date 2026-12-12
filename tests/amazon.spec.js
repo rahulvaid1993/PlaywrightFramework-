@@ -11,3 +11,30 @@ test("amazonLogin", async({page})=>{
     await searchBox.fill('laptop');
     await searchBox.press("Enter");
 });
+test("amazonLogin1", async({page})=>{
+
+    page.goto("https://www.amazon.in/");
+    const continueBtn = page.getByRole("button",{name : "Continue shopping"});
+    await continueBtn.click();
+    const searchBox = page.getByPlaceholder("Search Amazon.in");
+    await searchBox.fill('laptop');
+    await searchBox.press("Enter");
+});
+test("amazonLogin2", async({page})=>{
+
+    page.goto("https://www.amazon.in/");
+    const continueBtn = page.getByRole("button",{name : "Continue shopping"});
+    await continueBtn.click();
+    const searchBox = page.getByPlaceholder("Search Amazon.in");
+    await searchBox.fill('laptop');
+    await searchBox.press("Enter");
+});
+test("amazonLogin3", async({page})=>{
+
+    page.goto("https://www.amazon.in/");
+    const continueBtn = page.getByRole("button",{name : "Continue shopping"});
+    await continueBtn.click();
+    const searchBox = page.getByPlaceholder("Search Amazon.in");
+    await searchBox.fill('laptop');
+    await searchBox.press("Enter");
+});
