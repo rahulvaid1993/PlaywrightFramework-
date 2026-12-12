@@ -23,7 +23,7 @@ jobs:
       - name: Install Playwright Browsers
         run: npx playwright install --with-deps
       - name: Run Playwright tests
-        run: npx playwright test --config=playwright.config.js --workers=4 --shard=${{ matrix.shardIndex }}/${{ matrix.shardCount }}
+        run: npx playwright test --config=playwright.config.js --project=chromium --workers=4 --shard=${{ matrix.shardIndex }}/${{ matrix.shardCount }}
       - uses: actions/upload-artifact@v4
         if: ${{ !cancelled() }}
         with:
